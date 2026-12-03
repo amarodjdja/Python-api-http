@@ -55,6 +55,7 @@ def login() -> bool:
     for intento in range(1, 4):
         usuario = input("  Usuario   : ").strip()
         # getpass oculta la contraseña mientras se escribe (dato sensible)
+        print(" ---(shhh pon contraseña oculta)---")
         contrasena = getpass.getpass("  Contraseña: ")
 
         # Paso 2: validar que los campos no estén vacíos
